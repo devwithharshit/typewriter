@@ -1,3 +1,3 @@
 # TypeWriter
 
-https://ompant.github.io/TypeWriter/
+https://devwithharshit.github.io/typewriter/
